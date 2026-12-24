@@ -3,7 +3,6 @@
 Aplikasi web manajemen perpustakaan yang dibuat menggunakan framework **Laravel** sebagai bagian dari tugas praktikum mata kuliah **Pemrograman Framework**.
 
 ## Fitur Utama
-*(Sesuaikan dengan fitur yang ada di aplikasimu)*
 - Manajemen Data Buku (CRUD: Tambah, Lihat, Edit, Hapus)
 - Manajemen Data Anggota / Pengguna
 - Transaksi Peminjaman & Pengembalian Buku
@@ -11,13 +10,14 @@ Aplikasi web manajemen perpustakaan yang dibuat menggunakan framework **Laravel*
 - Pencarian dan Filter Data
 
 ## Teknologi yang Digunakan
-- **Backend:** PHP & Laravel *(sesuaikan versi, misal: PHP 8.2 / Laravel 11)*
-- **Database:** MySQL (`db_perpustakaan.sql`)
-- **Frontend:** Blade Template, HTML/CSS *(sesuaikan jika pakai Bootstrap/Tailwind)*
-- **Web Server / Local Environment:** XAMPP / Laragon
+- **Backend:** PHP 8.5 & Laravel 13
+- **Database:** MariaDB 10.11.16 (`db_perpustakaan.sql`)
+- **Frontend:** Blade Template, HTML/CSS
+- **Web Server / Local Environment:** XAMPP (phpMyAdmin 5.2.3)
+- **Tools & Lainnya:** Visual Studio Code, Google Chrome (Windows)
 
 ## Struktur Penting
-- `db_perpustakaan.sql` — File export database MySQL yang siap di-import.
+- `db_perpustakaan.sql` — File export database MariaDB/MySQL yang siap di-import.
 - `.env.example` — Template konfigurasi environment Laravel.
 
 ## Cara Menjalankan Project di Lokal
