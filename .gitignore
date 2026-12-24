@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 *.log
 .DS_Store
 .env
@@ -25,3 +26,8 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+=======
+*.gdoc
+*.gsheet
+*.gslides
+>>>>>>> af04c09cf0f153be2fedd9a14aaee8f5500f8e71
